@@ -28,19 +28,25 @@ A modern, intuitive mobile task management app built with React Native and Expo.
 
 ### Installation
 
-1. **Install dependencies**
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/itsosmx/co-task-manager.git
+   cd co-task-manager
+   ```
+
+2. **Install dependencies**
 
    ```bash
    npm install
    ```
 
-2. **Start the development server**
+3. **Start the development server**
 
    ```bash
    npx expo start
    ```
 
-3. **Run on device/simulator**
+4. **Run on device/simulator**
    - Press `i` for iOS simulator
    - Press `a` for Android emulator
    - Scan QR code with Expo Go app on your phone
